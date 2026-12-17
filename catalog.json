@@ -1,0 +1,152 @@
+{
+  "version": "1.0.0",
+  "featuredId": "001",
+  "books": [
+    {
+      "id": "001",
+      "title": {
+        "zh": "金刚经",
+        "en": "Diamond Sutra"
+      },
+      "category": "prajna",
+      "keywords": [
+        "金剛經",
+        "金刚般若波罗蜜经",
+        "Vajracchedika",
+        "鸠摩罗什"
+      ],
+      "status": "published",
+      "version": "V1.0",
+      "formats": [
+        "bilingual",
+        "illustrated",
+        "comic",
+        "interactive",
+        "offline"
+      ],
+      "cover": "assets/diamond.svg",
+      "readingUrl": "books/001-diamond-sutra/",
+      "downloadUrl": "books/001-diamond-sutra/index.html",
+      "summary": {
+        "zh": "鸠摩罗什译本，配三十二分对应漫画、中英共学与现代解读。经文、学习译文和解读分开呈现。",
+        "en": "Kumārajīva’s Chinese rendition, comics for all 32 sections, an English study translation, and separate modern commentary."
+      }
+    },
+    {
+      "id": "002",
+      "title": {
+        "zh": "心经",
+        "en": "Heart Sutra"
+      },
+      "category": "prajna",
+      "keywords": [
+        "心經",
+        "般若波罗蜜多心经"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "003",
+      "title": {
+        "zh": "楞严经",
+        "en": "Śūraṅgama Sūtra"
+      },
+      "category": "other",
+      "keywords": [
+        "楞嚴經",
+        "首楞严经"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "004",
+      "title": {
+        "zh": "华严经",
+        "en": "Avataṃsaka Sūtra"
+      },
+      "category": "avatamsaka",
+      "keywords": [
+        "華嚴經",
+        "Flower",
+        "Ornament"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "005",
+      "title": {
+        "zh": "六祖坛经",
+        "en": "Platform Sutra"
+      },
+      "category": "chan",
+      "keywords": [
+        "六祖壇經",
+        "慧能"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "006",
+      "title": {
+        "zh": "法华经",
+        "en": "Lotus Sutra"
+      },
+      "category": "lotus",
+      "keywords": [
+        "法華經",
+        "妙法莲华经"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "007",
+      "title": {
+        "zh": "维摩诘经",
+        "en": "Vimalakīrti Sūtra"
+      },
+      "category": "collected",
+      "keywords": [
+        "維摩詰經",
+        "维摩经"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "008",
+      "title": {
+        "zh": "大般涅槃经",
+        "en": "Mahāparinirvāṇa Sūtra"
+      },
+      "category": "nirvana",
+      "keywords": [
+        "涅槃经"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "009",
+      "title": {
+        "zh": "圆觉经",
+        "en": "Sutra of Perfect Enlightenment"
+      },
+      "category": "collected",
+      "keywords": [
+        "圓覺經",
+        "圆觉"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "010",
+      "title": {
+        "zh": "大般若经",
+        "en": "Mahāprajñāpāramitā Sūtra"
+      },
+      "category": "prajna",
+      "keywords": [
+        "大般若經"
+      ],
+      "status": "planned"
+    }
+  ]
+}
