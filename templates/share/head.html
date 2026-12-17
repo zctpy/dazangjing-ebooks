@@ -1,0 +1,24 @@
+<!-- Replace the example placeholders at build time; publish before sharing. -->
+<link rel="canonical" href="{{PUBLIC_PAGE_HTTPS}}">
+<meta property="og:title" content="{{SOCIAL_TITLE}}">
+<meta property="og:description" content="{{SOCIAL_DESCRIPTION}}">
+<meta property="og:type" content="book">
+<meta property="og:url" content="{{PUBLIC_PAGE_HTTPS}}">
+<meta property="og:image" content="{{PREVIEW_JPG_HTTPS}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="{{PREVIEW_ALT}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{SOCIAL_TITLE}}">
+<meta name="twitter:description" content="{{SOCIAL_DESCRIPTION}}">
+<meta name="twitter:image" content="{{PREVIEW_JPG_HTTPS}}">
+<meta name="twitter:image:alt" content="{{PREVIEW_ALT}}">
+<link rel="stylesheet" href="{{REPO_RELATIVE}}assets/share/share.css?v=1">
+<script type="application/json" id="oml-share-config">
+{"fileKey":"slug","url":"{{PUBLIC_PAGE_HTTPS}}","titleZh":"{{TITLE_ZH}}","titleEn":"{{TITLE_EN}}","promoZh":"{{PROMO_ZH}}","promoEn":"{{PROMO_EN}}","cover":"{{DOWNLOAD_COVER_RELATIVE}}","screenshot":"{{HOMEPAGE_JPG_RELATIVE}}"}
+</script>
+<script defer src="{{REPO_RELATIVE}}assets/share/card.js?v=1"></script>
+<script defer src="{{REPO_RELATIVE}}assets/share/share.js?v=1"></script>
+<!-- In the reader's existing header: -->
+<button type="button" class="oml-share-trigger" data-oml-share hidden aria-label="分享 Share">分享 <span class="oml-trigger-en">Share</span></button>
